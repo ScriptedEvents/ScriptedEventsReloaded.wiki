@@ -2,7 +2,7 @@
 To proceed, you have to have SER.dll already installed on your server.
 
 # What are scripts?
-Imagine scripts as a list of commands you are giving to the server in a text file. Instead of you running each command by yourself, you can make a script to store all of the commands, and run only that script!
+Imagine scripts as a list of commands you are giving to the server in a text file. Instead of you running each command by yourself, you can make a script to store all of the commands, and run just that script!
 
 # Where do I create scripts?
 Once you have SER installed on your server, you should see a folder named SER in your config folder (`EXILED -> Configs -> SER`) This is where all scripts are stored.
@@ -20,7 +20,7 @@ Print (Hello, World!)
 This is now a valid script!
 
 # How to run a script?
-You can either run it through the server console or remote admin using the `serrun` command. Simply do
+You can either run it through the server or remote admin console using the `serrun` command. Simply do
 ```
 serrun <scriptName>
 ```
@@ -28,3 +28,6 @@ So in our case, we replace `<scriptName>` with `myScript`:
 ```
 serrun myScript
 ```
+
+> [!IMPORTANT]
+When using remote admin console, you will need the `ser.run` permission, otherwise the script will not run.
