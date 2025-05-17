@@ -61,4 +61,5 @@ Using this information we can quickly make a player broadcast! Let's open the `m
 Print (Hello, World!)
 Broadcast * 3s (Hi everyone! This is a working broadcast!!!)
 ```
-Now if you run this script, you should get a broadcast similar to this:
+Now if you run this script, you should get a broadcast like this:
+![image](https://github.com/user-attachments/assets/ce498f87-68ff-4865-917b-e0bffd0e3f72)
