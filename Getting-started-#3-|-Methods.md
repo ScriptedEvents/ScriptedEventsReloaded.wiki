@@ -2,13 +2,18 @@
 Methods are those "commands" that I've been telling you about. These can take certain arguments/parameters and do something with them. These are the building blocks of your scripts.
 
 # What classifies as a method?
-For something to be classified as a method it needs to be:
-### 1. The first word in the line
+For something to be classified as a method by the script, it needs to:
+### 1. Be a valid method
+```
+❌ SendMassiveMessage (Hello, World!)
+✅ Print (Hello, World!)
+```
+### 2. Be the first word in the line
 ```
 ❌ test Print (Hello, World!)
 ✅ Print (Hello, World!)
 ```
-### 2. Starting with an uppercase letter
+### 3. Start with an uppercase letter
 ```
 ❌ print (Hello, World!)
 ✅ Print (Hello, World!)
