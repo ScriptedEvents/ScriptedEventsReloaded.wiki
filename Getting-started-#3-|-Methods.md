@@ -3,17 +3,17 @@ Methods are those "commands" that I've been telling you about. These can take ce
 
 # What classifies as a method?
 For something to be classified as a method by the script, it needs to:
-### 1. Be a valid method
+1. Be a valid method
 ```
 ❌ SendMassiveMessage (Hello, World!)
 ✅ Print (Hello, World!)
 ```
-### 2. Be the first word in the line
+2. Be the first word in the line
 ```
 ❌ test Print (Hello, World!)
 ✅ Print (Hello, World!)
 ```
-### 3. Start with an uppercase letter
+3. Start with an uppercase letter
 ```
 ❌ print (Hello, World!)
 ✅ Print (Hello, World!)
