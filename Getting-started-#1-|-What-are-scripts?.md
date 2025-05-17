@@ -17,3 +17,14 @@ Create a file called `myScript.txt`, this will be your first script. Once create
 ```
 Print (Hello, World!)
 ```
+This is now a valid script!
+
+# How to run a script?
+You can either run it through the server console or remote admin using the `serrun` command. Simply do
+```
+serrun <scriptName>
+```
+So in our case, we replace `<scriptName>` with `myScript`:
+```
+serrun myScript
+```
