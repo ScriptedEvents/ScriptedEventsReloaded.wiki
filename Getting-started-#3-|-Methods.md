@@ -39,4 +39,26 @@ Here's a small example of the output:
 ...
 ```
 # How to get information about a specific method?
-You can do `serhelp <methodName>` to get info about a specific method. This is the result when running `serhelp Broadcast`
+You can do `serhelp <methodName>` to get info about a specific method. Let's run the `serhelp Broadcast` command and see what it gives to us:
+```
+=== Broadcast ===
+> Sends a broadcast to players.
+
+
+This method expects the following arguments:
+
+(1) 'players' argument
+ - Expected value: Player variable e.g. @sussyBakas or '*' for all players.
+
+(2) 'duration' argument
+ - Expected value: Duration e.g. 5.3s
+
+(3) 'message' argument
+ - Expected value: Text value e.g. (Never Gonna Give You Up)
+```
+Using this information we can quickly make a player broadcast! Let's open the `myScript.txt` file in your `SER` folder, and add the following:
+```
+Print (Hello, World!)
+Broadcast * 3s (Hi everyone! This is a working broadcast!!!)
+```
+Now if you run this script, you should get a broadcast similar to this:
