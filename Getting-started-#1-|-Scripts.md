@@ -28,6 +28,7 @@ So in our case, we replace `<scriptName>` with `myScript`:
 ```
 serrun myScript
 ```
+You should now see a notification like this `[Script 'myScript'] Hello, World!`
 
 > [!IMPORTANT]
 When using remote admin console, you will need the `ser.run` permission, otherwise the script will not run.
