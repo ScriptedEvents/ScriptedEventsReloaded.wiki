@@ -13,11 +13,13 @@ For something to be classified as a method by the script, it needs to:
 ❌ test Print (Hello, World!)
 ✅ Print (Hello, World!)
 ```
-3. Start with an uppercase letter
+3. Be the exact same case-wise
 ```
 ❌ print (Hello, World!)
+❌ PRINT (Hello, World!)
 ✅ Print (Hello, World!)
 ```
+
 
 # What methods can I use?
 The `serhelp` command will tell you! If you do `serhelp methods`, you will get a list of all methods you have at your disposal.
