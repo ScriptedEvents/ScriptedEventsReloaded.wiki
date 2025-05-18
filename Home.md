@@ -1,2 +1,1 @@
-# How to get started with Scripted Events Reloaded?
-good question, idk
+- [Getting started #1 | Scripts](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%231-%7C-Scripts)
