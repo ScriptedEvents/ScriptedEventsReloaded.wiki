@@ -5,12 +5,12 @@ To proceed, you have to have SER.dll already installed on your server.
 Imagine scripts as a list of commands you are giving to the server in a text file. Instead of you running each command by yourself, you can make a script to store all of the commands, and run just that script!
 
 # Where do I create scripts?
-Once you have SER installed on your server, you should see a folder named SER in your config folder (`EXILED -> Configs -> SER`) This is where all scripts are stored.
+Once you have SER installed on your server, you should see a folder named SER in your config folder (`LabAPI -> configs -> Scripted Events Reborn`) This is where all scripts are stored.
 
 > [!IMPORTANT]
 If you don't see the folder, please restart your server. The folder should appear after the restart.
 If you still don't see the folder, it's likely that there is an issue that is specific to you.
-Check the console for any errors, and verify if your EXILED version is compatible with SER.
+Check the console for any errors, and verify if your server version is compatible with SER.
 
 # How to make a script?
 Create a file called `myScript.txt`, this will be your first script. Once created, copy the following:
