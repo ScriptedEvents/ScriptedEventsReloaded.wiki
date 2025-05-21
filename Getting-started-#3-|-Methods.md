@@ -50,14 +50,44 @@ You can do `serhelp <methodName>` to get info about a specific method. Let's run
 This method expects the following arguments:
 
 (1) 'players' argument
- - Expected value: Player variable e.g. @sussyBakas or '*' for all players.
+ - Expected value: * character (gets all) OR player variable e.g @myPlayers
 
 (2) 'duration' argument
- - Expected value: Duration e.g. 5.3s
+ - Expected value: duration e.g. 5.3s
 
 (3) 'message' argument
- - Expected value: Text value e.g. (Never Gonna Give You Up)
+ - Expected value: any text e.g. (Never Gonna Give You Up)
+
+
+Additional information about arguments:
+
+(2) 'duration' argument
+ - This argument supports a lot of formats, but you should use #ms (miliseconds), #s (seconds), #m (minutes), #h (hours) and #d (days). You can replace # with a number like 21.37, 69 e.g. '.5s' for half a second. Warning! You cannot put a negative number, as there is no negative duration (unless you bend spacetime).
 ```
+So, let's say we want a broadcast `Hi everyone! This is a working broadcast!!!` to every player for 3 seconds, how to do that?
+
+Well, we have 3 arguments:
+1. `players` argument
+
+If we want this argument to mean "all players", we can just use `*`, which "gets all" (in this case players).
+
+2. `duration` argument
+
+This argument provides us with a tutorial as to how to use it. We need to provide seconds, so we can use the `#s` format, where we replace `#` with our number, so we can use `3s`.
+
+3. `message` argument
+
+This is just the message we want to broadcast. We just put our message inside brackets like so: `(Hi everyone! This is a working broadcast!!!)`
+> [!IMPORTANT]
+> If the value of your argument has spaces, you MUST put it inside brackets. If you just put `Hi everyone! ...`, __each__ of these words will be assumed to be a __different argument__, causing an error.
+> ```
+>             #1      #2    #3  #4
+> ❌ Print example message to print
+>
+>                      #1
+> ✅ Print (example message to print)
+> ```
+
 Using this information we can quickly make a player broadcast! Let's open the `myScript.txt` file in your `SER` folder, and add the following:
 ```
 Print (Hello, World!)
