@@ -78,8 +78,8 @@ This argument provides us with a tutorial as to how to use it. We need to provid
 3. `message` argument
 
 This is just the message we want to broadcast. We just put our message inside brackets like so: `(Hi everyone! This is a working broadcast!!!)`
-> [!IMPORTANT]
-> If the value of your argument has spaces, you MUST put it inside brackets. If you just put `Hi everyone! ...`, __each__ of these words will be assumed to be a __different argument__, causing an error.
+> [!WARNING]
+> If the value of your argument (usually text) has spaces, you MUST put it inside brackets. If not, __each word__ will be assumed to be a __different argument__, causing an error.
 > ```
 >             #1      #2    #3  #4
 > ❌ Print example message to print
