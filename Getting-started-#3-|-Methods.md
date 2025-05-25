@@ -84,7 +84,7 @@ This is just the message we want to broadcast. We just put our message inside br
 >             #1      #2    #3  #4
 > ❌ Print example message to print
 >
->                      #1
+>           - - - - -  #1  - - - - -
 > ✅ Print (example message to print)
 > ```
 
