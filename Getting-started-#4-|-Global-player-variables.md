@@ -11,7 +11,7 @@ Imagine these like "road signs" that lead to specific players. Instead of checki
 >   Wait 1s
 > ❗ DestroyItem @scpPlayers Radio
 > ```
-> In this example, when an SCP changed their role before the `DestroyItem` method is executed, their radio will not be removed, because they are not in `@scpPlayers` variable anymore. This is adressed in `Getting started #5 | Local player variables`
+> In this example, when an SCP changed their role before the `DestroyItem` method is executed, their radio will not be removed, because they are not in `@scpPlayers` variable anymore. This issue is adressed in `Getting started #5 | Local player variables`
 
 # How to find available player variables?
 Simply run `serhelp variables`, and you will get a list of all available variables to use.
