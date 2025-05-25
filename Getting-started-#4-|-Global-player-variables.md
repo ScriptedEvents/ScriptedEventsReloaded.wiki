@@ -15,3 +15,6 @@ Imagine these like "road signs" that lead to specific players. Instead of checki
 
 # How to find available player variables?
 Simply run `serhelp variables`, and you will get a list of all available variables to use.
+
+> [!NOTE]
+> If there is no global player variable that satisfies your needs (e.g. getting players from room `EzGateA`), you will need to create a custom local player variable. This issue is adressed in `Getting started #5 | Local player variables`
