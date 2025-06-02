@@ -41,4 +41,24 @@ The issue presented here, where `@scpPlayers` can change its value because of th
 ```
 Now that we use `@playersGivenRadio` variable, we are certain that all radios will be removed from player inventories.
 ## 2) No global variables that satisfy your needs
-If you want to get all players from a room, e.g. `GateA`, you will need to check every single player's current room, and add them to your local variable accordingly.
+If you want to get all players from a room, e.g. `EzGateA`, you will need to check every single player's current room, and add them to your local variable accordingly.
+```
+@gateAPlayers = ()
+for @plr in @allPlayers
+
+ {*room} = Get @plr room
+ if ({*room} == UNDEFINED)
+  continue
+ end
+
+ {roomName} = RoomInfo {*room} name
+ if ({roomName} != EzGateA)
+  continue
+ end
+ 
+ @gateAPlayers = JoinPlayers @gateAPlayers @plr
+end
+```
+In short, we have an empty variable called `@gateAPlayers` and we add players to that variable if their current room is `EzGateA`.
+
+To fully know what is going on here, you will need to learn about loops, conditions, literal variables and object references. 
