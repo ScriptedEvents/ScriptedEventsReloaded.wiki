@@ -70,6 +70,8 @@ Well, we have 3 arguments:
 1. `players` argument
 
 If we want this argument to mean "all players", we can just use `*`, which "gets all" (in this case players).
+> [!TIP]
+> The `*` (or joker character) is available in many argument types, e.g. Door argument, Room argument etc. It simply just means "get everything."
 
 2. `duration` argument
 
