@@ -5,7 +5,7 @@ To proceed, you have to have SER.dll already installed on your server.
 Imagine scripts as a list of commands you are giving to the server in a text file. Instead of you running each command by yourself, you can make a script to store all of the commands, and run just that script!
 
 # Where do I create scripts?
-Once you have SER installed on your server, you should see a folder named SER in your config folder (`LabAPI -> configs -> Scripted Events Reborn`) This is where all scripts are stored.
+Once you have SER installed on your server, you should see a folder named SER in your config folder (`LabAPI -> configs -> Scripted Events Reloaded`) This is where all scripts are stored.
 
 > [!IMPORTANT]
 If you don't see the folder, please restart your server. The folder should appear after the restart.
