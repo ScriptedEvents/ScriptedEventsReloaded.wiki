@@ -14,6 +14,14 @@ This will create `@myLocalVar` with the same players that `@scpPlayers` has **in
 @myLocalVar = JoinPlayers @classDPlayers @scientistPlayers
 ```
 This will get the player value from the `JoinPlayers` method.
+### 3) Make an empty variable using `()`
+```
+@myLocalVar = ()
+```
+
+> [!IMPORTANT]
+> - Variable name must start with a lowercase letter 
+> - Variable name can only be made up of letters and numbers
 
 # Solving problems with global variables
 ## 1) Global variables changing values mid script
@@ -32,3 +40,4 @@ The issue presented here, where `@scpPlayers` can change its value because of th
 👍 DestroyItem @playersGivenRadio Radio
 ```
 Now that we use `@playersGivenRadio` variable, we are certain that all radios will be removed from player inventories.
+## 2) No global variables that meet your needs
