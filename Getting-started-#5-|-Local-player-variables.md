@@ -40,4 +40,5 @@ The issue presented here, where `@scpPlayers` can change its value because of th
 👍 DestroyItem @playersGivenRadio Radio
 ```
 Now that we use `@playersGivenRadio` variable, we are certain that all radios will be removed from player inventories.
-## 2) No global variables that meet your needs
+## 2) No global variables that satisfy your needs
+If you want to get all players from a room, e.g. `GateA`, you will need to check every single player's current room, and add them to your local variable accordingly.
