@@ -14,3 +14,21 @@ This will create `@myLocalVar` with the same players that `@scpPlayers` has **in
 @myLocalVar = JoinPlayers @classDPlayers @scientistPlayers
 ```
 This will get the player value from the `JoinPlayers` method.
+
+# Solving problems with global variables
+## 1) Global variables changing values mid script
+```
+  GiveItem @scpPlayers Radio
+  Wait 1s
+❗ DestroyItem @scpPlayers Radio
+```
+The issue presented here, where `@scpPlayers` can change its value because of the `Wait 1s` method can be remedied with local variables. 
+
+```
+   @playersGivenRadio = @scpPlayers
+
+   GiveItem @playersGivenRadio Radio
+   Wait 1s
+👍 DestroyItem @playersGivenRadio Radio
+```
+Now that we use `@playersGivenRadio` variable, we are certain that all radios will be removed from player inventories.
