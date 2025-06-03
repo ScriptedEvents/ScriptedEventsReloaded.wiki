@@ -13,6 +13,10 @@ Imagine these like "road signs" that lead to specific players. Instead of checki
 > ```
 > In this example, when an SCP changed their role before the `DestroyItem` method is executed, their radio will not be removed, because they are not in `@scpPlayers` variable anymore. This issue is adressed in `Getting started #5 | Local player variables`
 
+# Convention
+- Player variables like `@scpPlayers` **start with the `@` prefix**, which tells SER that this value holds players - kinda like pinging people on Discord
+- The part after the `@` prefix is called the **variable name**, which must start with a lowercase letter, but the name can also include uppercase letters and numbers.
+
 # How to find available player variables?
 Simply run `serhelp variables`, and you will get a list of all available variables to use.
 
