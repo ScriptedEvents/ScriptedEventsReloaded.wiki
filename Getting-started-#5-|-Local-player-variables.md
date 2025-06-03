@@ -19,7 +19,7 @@ This will create `@myLocalVar` with the same players that `@scpPlayers` has **in
 ```
 @myLocalVar = ()
 ```
-Useful for adding players manually, using your own, custom system.
+Useful for adding players manually using a custom system.
 ### 3) Get a player value from a method 
 ```
 @myLocalVar = JoinPlayers @classDPlayers @scientistPlayers
