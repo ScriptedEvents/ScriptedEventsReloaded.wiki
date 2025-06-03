@@ -1,1 +1,1 @@
-### 🎇 Scripted Events Reloaded ✨
+# Support the `Scripted Events Reloaded` project by starring it on GitHub! ⭐
