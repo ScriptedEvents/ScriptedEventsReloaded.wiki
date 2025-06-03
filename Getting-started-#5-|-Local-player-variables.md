@@ -1,27 +1,33 @@
-# How do local player variables differ from global ones?
-1. Their value is static; it will not change by itself.
+# Why use local player variables?
+While global variables are useful, they can sometimes lead to unexpected behavior in your scripts. Local player variables offer more control and predictability, making your scripts more robust.
+
+# How do local variables differ from global ones?
+1. They hold a **snapshot** of players provided. They won't automatically update, even when made from a global variable.
 2. They're accessible only in the script in which they were created.
-3. You can freely modify their contents.
+3. You can freely add or remove players from them.
 
 # How to create a local player variable?
+> [!IMPORTANT]
+> - Variable name must start with a lowercase letter 
+> - Variable name can only be made up of letters and number
 ### 1) Use an existing global player variable
 ```
 @myLocalVar = @scpPlayers
 ```
 This will create `@myLocalVar` with the same players that `@scpPlayers` has **in that moment!**
-### 2) Get a player value from a method
+### 2) Make an empty variable using `()`
+```
+@myLocalVar = ()
+```
+Useful for adding players manually, using your own, custom system.
+### 3) Get a player value from a method 
 ```
 @myLocalVar = JoinPlayers @classDPlayers @scientistPlayers
 ```
 This will get the player value from the `JoinPlayers` method.
-### 3) Make an empty variable using `()`
-```
-@myLocalVar = ()
-```
-
-> [!IMPORTANT]
-> - Variable name must start with a lowercase letter 
-> - Variable name can only be made up of letters and numbers
+> [!NOTE]
+> The use of methods as values will be explained later down the tutorial series.
+> Don't worry about it for now, we will be coming back to this.
 
 # Solving problems with global variables
 ## 1) Global variables changing values mid script
@@ -60,5 +66,6 @@ for @plr in @allPlayers
 end
 ```
 In short, we have an empty variable called `@gateAPlayers` and we add players to that variable if their current room is `EzGateA`.
-
-To fully know what is going on here, you will need to learn about loops, conditions, literal variables and object references. 
+> [!NOTE]
+> The use of loops, conditions, literal variables and object references will be explained later down the tutorial series.
+> Don't worry about it for now, we will be coming back to this.
