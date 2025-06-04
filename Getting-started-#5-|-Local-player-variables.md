@@ -10,6 +10,13 @@ While global variables are useful, they can sometimes lead to unexpected behavio
 > [!IMPORTANT]
 > - Variable name must start with a lowercase letter 
 > - Variable name can only be made up of letters and numbers
+> ```
+> ✅ @myPlayers
+> ✅ @scp999
+> ❌ @Idiot
+> ❌ @999
+> ❌ @i_love_vars
+> ```
 ### 1) Use an existing global player variable
 ```
 @myLocalVar = @scpPlayers
