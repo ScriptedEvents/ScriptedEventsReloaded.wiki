@@ -37,7 +37,7 @@ This will get the player value from the `JoinPlayers` method.
 > Don't worry about it for now, we will be coming back to this.
 
 # Solving problems with global variables
-## 1) Global variables changing values mid script
+### 1) Global variables changing values mid script
 ```
   GiveItem @scpPlayers Radio
   Wait 1s
@@ -53,7 +53,7 @@ The issue presented here, where `@scpPlayers` can change its value because of th
 👍 DestroyItem @playersGivenRadio Radio
 ```
 Now that we use the `@playersGivenRadio` variable, we are certain that all radios will be removed from player inventories.
-## 2) No global variables that satisfy your needs
+### 2) No global variables that satisfy your needs
 If you want to get all players from a room, e.g. `EzGateA`, you will need to check every single player's current room, and add them to your local variable accordingly.
 ```
 @gateAPlayers = ()
