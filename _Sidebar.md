@@ -1,4 +1,5 @@
 # Getting started
+(These tutorials are ordered, start from the top)
 ### [Scripts](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Scripts)
 ### [serhelp command](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-serhelp-command)
 ### [Methods](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Methods)
