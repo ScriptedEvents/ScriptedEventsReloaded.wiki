@@ -1,6 +1,6 @@
 # Getting started
-### [#1 | Scripts](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Scripts)
-### [#2 | serhelp command](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-serhelp-command)
-### [#3 | Methods](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Methods)
-### [#4 | Global player variables](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Global-player-variables)
-### [#5 | Local player variables](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Local-player-variables)
+### [Scripts](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Scripts)
+### [serhelp command](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-serhelp-command)
+### [Methods](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Methods)
+### [Global player variables](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Global-player-variables)
+### [Local player variables](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Local-player-variables)
