@@ -9,7 +9,7 @@ While global variables are useful, they can sometimes lead to unexpected behavio
 # How to create a local player variable?
 > [!IMPORTANT]
 > - Variable name must start with a lowercase letter 
-> - Variable name can only be made up of letters and number
+> - Variable name can only be made up of letters and numbers
 ### 1) Use an existing global player variable
 ```
 @myLocalVar = @scpPlayers
@@ -45,7 +45,7 @@ The issue presented here, where `@scpPlayers` can change its value because of th
    Wait 1s
 👍 DestroyItem @playersGivenRadio Radio
 ```
-Now that we use `@playersGivenRadio` variable, we are certain that all radios will be removed from player inventories.
+Now that we use the `@playersGivenRadio` variable, we are certain that all radios will be removed from player inventories.
 ## 2) No global variables that satisfy your needs
 If you want to get all players from a room, e.g. `EzGateA`, you will need to check every single player's current room, and add them to your local variable accordingly.
 ```
