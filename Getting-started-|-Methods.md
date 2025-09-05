@@ -5,19 +5,19 @@ Methods are those "commands" that I've been telling you about. These can take ce
 For something to be classified as a method by the script, it needs to:
 1. Be a valid method
 ```
-❌ SendMassiveMessage (Hello, World!)
-✅ Print (Hello, World!)
+❌ SendMassiveMessage "Hello, World!"
+✅ Reply "Hello, World!"
 ```
 2. Be the first word in the line
 ```
-❌ test Print (Hello, World!)
-✅ Print (Hello, World!)
+❌ test Print "Hello, World!"
+✅ Reply "Hello, World!"
 ```
 3. Be the exact same case-wise
 ```
-❌ print (Hello, World!)
-❌ PRINT (Hello, World!)
-✅ Print (Hello, World!)
+❌ print "Hello, World!"
+❌ PRINT "Hello, World!"
+✅ Print "Hello, World!"
 ```
 
 
@@ -79,21 +79,21 @@ This argument provides us with a tutorial as to how to use it. We need to provid
 
 3. `message` argument
 
-This is just the message we want to broadcast. We just put our message inside brackets like so: `(Hi everyone! This is a working broadcast!!!)`
+This is just the message we want to broadcast. We just put our message inside quotes like so: `"Hi everyone! This is a working broadcast!!!"`
 > [!WARNING]
-> If the value of your argument (usually text) has spaces, you MUST put it inside brackets. If not, __each word__ will be assumed to be a __different argument__, causing an error.
+> If the value of your argument (usually text) has spaces, you MUST put it inside quotes. If not, __each word__ will be assumed to be a __different argument__, causing an error.
 > ```
 >             #1      #2    #3  #4
-> ❌ Print example message to print
+> ❌ Reply example message to print
 >
 >           - - - - -  #1  - - - - -
-> ✅ Print (example message to print)
+> ✅ Reply "example message to print"
 > ```
 
 Using this information we can quickly make a player broadcast! Let's open the `myScript.txt` file in your `SER` folder, and add the following:
 ```
-Print (Hello, World!)
-Broadcast * 3s (Hi everyone! This is a working broadcast!!!)
+Reply "Hello, World!"
+Broadcast * 3s "Hi everyone! This is a working broadcast!!!"
 ```
 Now if you run this script, you should get a broadcast like this:
 ![image](https://github.com/user-attachments/assets/ce498f87-68ff-4865-917b-e0bffd0e3f72)
