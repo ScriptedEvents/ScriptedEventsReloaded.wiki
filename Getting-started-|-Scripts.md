@@ -1,6 +1,9 @@
 > [!NOTE]
 To proceed, you have to have SER.dll already installed on your server.
 
+> [!IMPORTANT]
+SER requires a dependency called NCalc.dll for managing things like conditions, but it's not required.
+
 # What are scripts?
 Imagine scripts as a list of commands you are giving to the server in a text file. Instead of you running each command by yourself, you can make a script to store all of the commands, and run just that script!
 
@@ -15,7 +18,7 @@ Check the console for any errors, and verify if your server version is compatibl
 # How to make a script?
 Create a file called `myScript.txt`, this will be your first script. Once created, copy the following:
 ```
-Print (Hello, World!)
+Reply "Hello, World!"
 ```
 This is now a valid script!
 
