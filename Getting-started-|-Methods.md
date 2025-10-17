@@ -8,7 +8,7 @@ For something to be classified as a method by the script, it needs to:
 ❌ SendMassiveMessage "Hello, World!"
 ✅ Reply "Hello, World!"
 ```
-2. Be the first word in the line
+2. Be the first word in the line (exceptions apply)
 ```
 ❌ test Print "Hello, World!"
 ✅ Reply "Hello, World!"
