@@ -63,14 +63,24 @@ Well, we have 3 arguments:
 1. `players` argument
 
 If we want this argument to mean "all players", we can just use `*`, which represents all players.
+```
+Broadcast *
+```
 
 2. `duration` argument
 
 This argument provides us with a tutorial as to how to use it. We need to provide seconds, so we can use the `#s` format, where we replace `#` with our number, so we can use `3s`.
+```
+Broadcast * 3s
+```
 
 3. `message` argument
+This will be the text that will be displayed, so we provide `"cool broadcast"`
 
-This is just the message we want to broadcast. We just put our message inside quotes like so: `"Hi everyone! This is a working broadcast!!!"`
+```
+Broadcast * 3s "cool broadcast"
+```
+
 > [!WARNING]
 > If the value of your argument (usually text) has spaces, you MUST put it inside quotes. If not, __each word__ will be assumed to be a __different argument__, causing an error.
 > ```
@@ -80,6 +90,7 @@ This is just the message we want to broadcast. We just put our message inside qu
 >           - - - - -  #1  - - - - -
 > ✅ Reply "example message to print"
 > ```
+
 
 Using this information we can quickly make a player broadcast! Let's open the `myScript.txt` file in your `SER` folder, and add the following:
 ```
