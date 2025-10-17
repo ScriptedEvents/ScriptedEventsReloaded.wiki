@@ -48,30 +48,21 @@ You can do `serhelp <methodName>` to get info about a specific method. Let's run
 
 
 This method expects the following arguments:
-
 (1) 'players' argument
- - Expected value: * character (gets all) OR player variable e.g @myPlayers
+ - Expected value: Player variable e.g. @players or * for every player
 
 (2) 'duration' argument
- - Expected value: duration e.g. 5.3s
+ - Expected value: Duration in format #ms (milliseconds), #s (seconds), #m (minutes) etc., e.g. 5s or 2m
 
 (3) 'message' argument
- - Expected value: any text e.g. (Never Gonna Give You Up)
-
-
-Additional information about arguments:
-
-(2) 'duration' argument
- - This argument supports a lot of formats, but you should use #ms (miliseconds), #s (seconds), #m (minutes), #h (hours) and #d (days). You can replace # with a number like 21.37, 69 e.g. '.5s' for half a second. Warning! You cannot put a negative number, as there is no negative duration (unless you bend spacetime).
+ - Expected value: Any text e.g. "Hello, World!"
 ```
-So, let's say we want a broadcast `Hi everyone! This is a working broadcast!!!` to every player for 3 seconds, how to do that?
+So, let's say we want a broadcast `cool broadcast` to every player for 3 seconds, how to do that?
 
 Well, we have 3 arguments:
 1. `players` argument
 
-If we want this argument to mean "all players", we can just use `*`, which "gets all" (in this case players).
-> [!TIP]
-> The `*` (or joker character) is available in many argument types, e.g. Door argument, Room argument etc. It simply just means "get everything."
+If we want this argument to mean "all players", we can just use `*`, which represents all players.
 
 2. `duration` argument
 
@@ -93,7 +84,13 @@ This is just the message we want to broadcast. We just put our message inside qu
 Using this information we can quickly make a player broadcast! Let's open the `myScript.txt` file in your `SER` folder, and add the following:
 ```
 Reply "Hello, World!"
-Broadcast * 3s "Hi everyone! This is a working broadcast!!!"
+Broadcast * 3s "cool broadcast"
 ```
 Now if you run this script, you should get a broadcast like this:
-![image](https://github.com/user-attachments/assets/ce498f87-68ff-4865-917b-e0bffd0e3f72)
+<img width="833" height="280" alt="image" src="https://github.com/user-attachments/assets/126d0612-4b1d-4d83-b492-78def6ca546b" />
+
+Additionally, you can provide format specifiers like so:
+```
+Broadcast * 3s "<b><color=#ff88ff>cool</color><br><color=#4444ff>broadcast</color></b>"
+```
+<img width="783" height="250" alt="image" src="https://github.com/user-attachments/assets/df6bf41c-2f91-4d25-aa4d-913ffd40587b" />
