@@ -6,3 +6,4 @@
 ### [Yielding methods](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Yielding-methods)
 ### [Global player variables](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Global-player-variables)
 ### [Local player variables](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Local-player-variables)
+### [Local literal variables](https://github.com/Elektryk-Andrzej/ScriptedEventsReloaded/wiki/Getting-started-%7C-Local-literal-variables)
