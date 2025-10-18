@@ -32,9 +32,16 @@ Useful for adding players manually using a custom system.
 @myLocalVar = JoinPlayers @classDPlayers @scientistPlayers
 ```
 This will get the player value from the `JoinPlayers` method.
-> [!NOTE]
-> The use of methods as values will be explained later down the tutorial series.
-> Don't worry about it for now, we will be coming back to this.
+
+_The use of methods as values will be explained later down the tutorial series._
+_Don't worry about it for now, we will be coming back to this._
+
+> [!IMPORTANT]
+> Some local variables are provided to you automatically for ease of use, most importantly:
+> ## The `@sender` variable
+> This variable always contains 1 player, the person who ran the script.
+> 
+> This does **NOT** happen if the script was ran from e.g. the server console - keep this in mind!
 
 # Use case for local variables
 ### Global variables changing values mid script
