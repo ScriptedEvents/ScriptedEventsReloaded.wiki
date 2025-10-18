@@ -3,7 +3,7 @@ Literal variables store values that __represent data that can be written down__ 
 
 # How to create a literal variable?
 > [!IMPORTANT]
-> These follow the same rules as player variables do, so:
+> Naming convention for literal variables follows the same rules as player variables do, so:
 > ```
 > ✅ $literally1984
 > ✅ $releaseTheEpsteinFiles
