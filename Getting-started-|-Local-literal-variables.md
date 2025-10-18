@@ -47,6 +47,3 @@ Reply $amount
 > [!IMPORTANT]
 > Literal variables have one thing in common, **they can be represented as text**, so the `Reply` method can accept these as a valid reply message.
 
-> [!WARNING]
-> By default, you can't run scripts from the RemoteAdmin console. 
-
