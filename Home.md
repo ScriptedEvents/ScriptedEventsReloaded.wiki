@@ -1,4 +1,3 @@
-> [!WARNING]
-This wiki is a work in progress. Contact `@elektryk_andrzej` if you have any questions regarding SER for now.
-
-# Use the sidebar on the right for navigation -->
+# Welcome to the SER Wiki!
+SER has recently transitioned from GitHub to GitBook for its documentation. You can find an up-to-date tutorial here:
+> https://scriptedeventsreloaded.gitbook.io/docs/tutorial
