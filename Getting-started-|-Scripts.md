@@ -1,9 +1,6 @@
 > [!NOTE]
 To proceed, you have to have SER.dll already installed on your server.
 
-> [!IMPORTANT]
-SER requires a dependency called NCalc.dll for managing things like conditions, but it's not strictly required.
-
 # What are scripts?
 Imagine scripts as a list of commands you are giving to the server in a text file. Instead of you running each command by yourself, you can make a script to store all of the commands, and run just that script!
 
